@@ -1,5 +1,7 @@
 # BunnyBoard 🐰
 
+[English version](README.en.md)
+
 Pizarra compartida: te pones un nombre, eliges un animal y dibujas o escribes con los demás.
 Al pasar el mouse sobre algo se ve de quién es (en el celular: herramienta mano y tocar).
 
